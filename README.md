@@ -617,6 +617,17 @@ Le code a été intégré progressivement dans le projet
 et les différentes étapes ont fait l'objet
 de vérifications et de tests locaux.
 
-## 12. Auteur
+## 12. Temps de réalisation
+
+Le temps total consacré à la réalisation du projet
+est d'environ 4h30 heures, incluant :
+
+- L'initialisation et la configuration du projet.
+- Le développement du Backend et du Frontend.
+- La mise en place des tests automatisés.
+- La résolution des problèmes techniques.
+- La rédaction de la documentation.
+
+## 13. Auteur
 
 Nick Mathieu RAKOTOMANANA
